@@ -118,7 +118,3 @@
   <a href="https://github.com/christian-elias38">
     <img src="https://img.shields.io/badge/GitHub-1E1A1D?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-</p>
-
-<p align="center"><b>🚀 Build • Learn • Explore • Improve</b></p>
-</p>
