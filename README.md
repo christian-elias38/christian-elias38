@@ -11,7 +11,6 @@
 ## 👨‍💻 About Me
 
 - 🎓 4th-year Software Engineering student at **AAU**
-- 💻 Currently in the **Information Technology (IT) stream**
 - 🚀 Interested in Full-Stack & Mobile Development
 - ☁️ Exploring Cloud Computing, Networking & DevOps
 - 🔐 Interested in Cybersecurity & IT Infrastructure
