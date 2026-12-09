@@ -76,16 +76,6 @@
 
 ---
 
-## 💼 Experience
-
-**Software Development Intern — TillaCover**
-
-- Developed features for a Corporate Employee Benefits Dashboard.
-- Worked with frontend interfaces, APIs and user workflows.
-- Contributed to debugging, testing and UI improvements.
-
----
-
 ## 🎯 Currently Learning
 
 - Full-Stack Development
