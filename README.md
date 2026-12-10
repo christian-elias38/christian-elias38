@@ -14,7 +14,6 @@
 - 🚀 Interested in Full-Stack & Mobile Development
 - ☁️ Exploring Cloud Computing, Networking & DevOps
 - 🔐 Interested in Cybersecurity & IT Infrastructure
-- 💼 Former Software Development Intern at **TillaCover**
 - 🤝 Open to collaboration and internship opportunities
 
 ---
